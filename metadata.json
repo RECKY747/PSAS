@@ -1,0 +1,6 @@
+{
+  "name": "Shoestallers Storefront",
+  "description": "A premium monochrome athletic and lifestyle storefront featuring Nike-inspired design aesthetics, interactive product search and criteria filtering, real-time shopping cart and wishlist management, and customized Join Us and Sign In member access portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
