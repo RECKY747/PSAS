@@ -18,7 +18,7 @@ unset($_SESSION['flash']);
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SHOESTALLERS - Home</title>
+    <title>SHOESTALLERS - Beranda</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -27,16 +27,16 @@ unset($_SESSION['flash']);
     <main>
         <section class="hero hero-main">
             <div class="hero-copy">
-                <h1>OWN THE MOMENT.</h1>
-                <p>Engineered for high-performance commerce, blending raw energy with sophisticated craftsmanship. Discover the New Release collection.</p>
+                <h1>KUASAI MOMENMU.</h1>
+                <p>Dirancang untuk performa tinggi, memadukan energi mentah dengan pengerjaan canggih. Temukan koleksi rilis terbaru.</p>
                 <div class="hero-actions">
-                    <a class="btn btn-primary" href="#produk">Shop Now</a>
-                    <a class="btn btn-outline" href="#produk">Watch Trailer</a>
+                    <a class="btn btn-primary" href="#produk">Belanja Sekarang</a>
+                    <a class="btn btn-outline" href="#produk">Tonton Trailer</a>
                 </div>
             </div>
             <div class="hero-visual">
                 <div class="hero-visual-card">
-                    <img src="https://images.unsplash.com/photo-1519741491598-f0427b2b534c?auto=format&fit=crop&w=900&q=80" alt="Featured sneakers">
+                    <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRpJkIw-Z7kVVDkOrxeBCtfSex0NQib8XaWPsGHi_uh5NbGpZX2BdZnh_qEbgYOPZR6RACxBfce8t3ts2iv8ZoI36IO1EKLD3a6KaquD_TyvMcmLR2ZH5MZVA" alt="Featured sneakers">
                 </div>
             </div>
         </section>
@@ -44,13 +44,13 @@ unset($_SESSION['flash']);
         <section class="collection-section">
             <div class="collection-header">
                 <div>
-                    <span>Essential Gear</span>
-                    <h2>New Collection</h2>
+                    <span>Perlengkapan Esensial</span>
+                    <h2>Koleksi Baru</h2>
                 </div>
                 <div class="collection-filters">
-                    <button class="filter active">All</button>
-                    <button class="filter">Running</button>
-                    <button class="filter">Basketball</button>
+                    <button class="filter active">Semua</button>
+                    <button class="filter">Lari</button>
+                    <button class="filter">Basket</button>
                     <button class="filter">Lifestyle</button>
                 </div>
             </div>
@@ -75,59 +75,59 @@ unset($_SESSION['flash']);
 
         <section class="feature-panel feature-light">
             <div class="feature-copy">
-                <span>Raw Energy</span>
-                <h2>Speed refined. Power redefined.</h2>
+                <span>Energi Mentah</span>
+                <h2>Kecepatan disempurnakan. Kekuatan didefinisikan ulang.</h2>
                 <div class="feature-meta">
                     <div>
-                        <span>Price</span>
+                        <span>Harga</span>
                         <strong>$189.99</strong>
                     </div>
                     <div>
-                        <span>Colorway</span>
+                        <span>Warna</span>
                         <div class="color-swatch-grid">
                             <button class="swatch active"></button>
                             <button class="swatch"></button>
                         </div>
                     </div>
                 </div>
-                <a class="btn btn-outline" href="actions.php?action=add-to-cart&id=<?= urlencode($products[4]['id']) ?>&redirect=home.php#produk">Add to Cart</a>
+                <a class="btn btn-outline" href="actions.php?action=add-to-cart&id=<?= urlencode($products[4]['id']) ?>&redirect=home.php#produk">Tambah ke Keranjang</a>
             </div>
             <div class="feature-image feature-image-large">
-                <img src="https://images.unsplash.com/photo-1595950652970-f805d83fe5cd?auto=format&fit=crop&w=900&q=80" alt="Raw Energy shoe">
+                <img src="https://static.nike.com/a/images/t_prod_pc/w_960,c_limit,q_auto,f_auto/4c824f9c-d23d-43e8-8883-f2ecb1d747e6/nike-sb-zoom-tennis-classic-x-rassvet-blue-void-and-sail-io9846-400-release-date.jpg" alt="Raw Energy shoe">
             </div>
         </section>
 
         <section class="feature-panel feature-dark">
             <div class="feature-image feature-image-large">
-                <img src="https://images.unsplash.com/photo-1519741491598-f0427b2b534c?auto=format&fit=crop&w=900&q=80" alt="Stealth mode sneaker">
+                <img src="https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/3b621928-ac21-4ff9-8180-a97d1ffc7a9f/ZM+VAPOR+16+ELITE+FG+SE.png" alt="Stealth mode sneaker">
             </div>
             <div class="feature-copy feature-copy-right">
-                <span>Stealth Mode</span>
-                <h2>Atmospheric depth in every stride.</h2>
+                <span>Mode Siluman</span>
+                <h2>Kedalaman atmosferis di setiap langkah.</h2>
                 <div class="size-grid">
                     <button>9.5</button>
                     <button class="active">10.5</button>
                     <button>11.5</button>
                 </div>
-                <a class="btn btn-primary" href="#produk">Get Early Access</a>
+                <a class="btn btn-primary" href="#produk">Dapatkan Akses Awal</a>
             </div>
         </section>
 
         <section class="elite-section">
             <div class="elite-copy">
-                <span>Elite Series</span>
-                <h2>The standard for premium craftsmanship.</h2>
+                <span>Seri Elite</span>
+                <h2>Standar untuk pengerjaan premium.</h2>
                 <div class="elite-features">
                     <div class="feature-card">
-                        <strong>Ultra Light</strong>
-                        <p>Full mesh upper construction.</p>
+                        <strong>Ultra Ringan</strong>
+                        <p>Konstruksi atas full mesh.</p>
                     </div>
                     <div class="feature-card">
                         <strong>Max Bounce</strong>
-                        <p>Recycled carbon foam tech.</p>
+                        <p>Teknologi busa karbon daur ulang.</p>
                     </div>
                 </div>
-                <a class="btn btn-primary" href="#produk">Shop Elite</a>
+                <a class="btn btn-primary" href="#produk">Belanja Elite</a>
             </div>
             <div class="elite-image">
                 <img src="https://images.unsplash.com/photo-1542293787938-c9e299b8807c?auto=format&fit=crop&w=900&q=80" alt="Elite Series shoe">
@@ -138,20 +138,20 @@ unset($_SESSION['flash']);
             <div class="store-large-card">
                 <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=80" alt="Street is your track">
                 <div class="store-large-copy">
-                    <span>The street is your track.</span>
-                    <strong>Discover running</strong>
+                    <span>Jalanan adalah lintasanmu.</span>
+                    <strong>Temukan koleksi lari</strong>
                 </div>
             </div>
             <div class="store-side-cards">
                 <div class="store-card">
-                    <span>Find a Store</span>
-                    <p>Experience Shoestallers excellence in person. Discover locations worldwide.</p>
-                    <a href="#">View Map →</a>
+                    <span>Cari Toko</span>
+                    <p>Rasakan keunggulan Shoestallers langsung di toko. Temukan lokasi di seluruh dunia.</p>
+                    <a href="#">Lihat Peta →</a>
                 </div>
                 <div class="store-card">
-                    <span>Member Rewards</span>
-                    <p>Get exclusive access to the best of Shoestallers. Join for free today.</p>
-                    <a href="#">Join Now →</a>
+                    <span>Hadiah Anggota</span>
+                    <p>Dapatkan akses eksklusif ke yang terbaik dari Shoestallers. Gabung gratis hari ini.</p>
+                    <a href="#">Gabung Sekarang →</a>
                 </div>
             </div>
         </section>

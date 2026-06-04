@@ -33,7 +33,7 @@ $recommended = array_slice($products, 0, 4);
                 <h2>Keranjang Belanja</h2>
             </div>
             <div class="cart-summary-mini">
-                <span><?= $cartCount ?> items</span>
+                <span><?= $cartCount ?> item</span>
                 <strong><?= rupiah($cartTotal) ?></strong>
             </div>
         </section>
@@ -77,29 +77,29 @@ $recommended = array_slice($products, 0, 4);
 
             <aside class="cart-summary-box">
                 <div class="summary-card">
-                    <h3>Summary</h3>
+                    <h3>Ringkasan</h3>
                     <div class="summary-item"><span>Subtotal</span><span><?= rupiah($cartTotal) ?></span></div>
                     <div class="summary-item"><span>Ongkos Kirim</span><span>Rp 0</span></div>
                     <div class="summary-item"><span>Pajak</span><span>Rp 0</span></div>
                     <div class="summary-total"><span>Total</span><strong><?= rupiah($cartTotal) ?></strong></div>
                     <div class="promo-code">
                         <input type="text" placeholder="Kode Promo">
-                        <button class="btn btn-outline">Apply</button>
+                        <button class="btn btn-outline">Terapkan</button>
                     </div>
                     <?php if (!empty($cartItems)): ?>
                         <div class="summary-actions">
                             <a class="btn btn-outline btn-full" href="actions.php?action=clear-cart&redirect=cart.php">Bersihkan Keranjang</a>
                         </div>
                     <?php endif; ?>
-                    <a class="btn btn-primary btn-full" href="checkout.php">Checkout</a>
+                    <a class="btn btn-primary btn-full" href="checkout.php">Lanjutkan Pembayaran</a>
                 </div>
             </aside>
         </section>
 
         <section class="recommend-section">
             <div class="section-header">
-                <span>Recommended for You</span>
-                <h2>Maybe You’ll Like</h2>
+                <span>Direkomendasikan untuk Anda</span>
+                <h2>Mungkin Anda Suka</h2>
             </div>
             <div class="recommend-grid">
                 <?php foreach ($recommended as $product): ?>

@@ -24,7 +24,7 @@ $shippingPhone = $currentUser['phone'] ?? '';
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SHOESTALLERS - Checkout</title>
+    <title>SHOESTALLERS - Pembayaran</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -33,7 +33,7 @@ $shippingPhone = $currentUser['phone'] ?? '';
     <main class="checkout-page">
         <section class="checkout-panel">
             <div class="section-header">
-                <span>Checkout</span>
+                <span>Pembayaran</span>
                 <h2>Review Pesanan & Pengiriman</h2>
             </div>
 

@@ -22,7 +22,7 @@ $orders = array_reverse($orders);
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SHOESTALLERS - Order History</title>
+    <title>SHOESTALLERS - Riwayat Pesanan</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -31,13 +31,13 @@ $orders = array_reverse($orders);
     <main class="history-page">
         <section class="history-header">
             <div class="breadcrumb">
-                <a href="profile.php">Profile</a>
+                <a href="profile.php">Profil</a>
                 <span>›</span>
-                <span>Order History</span>
+                <span>Riwayat Pesanan</span>
             </div>
             <div>
-                <span>Order History</span>
-                <h2>Your Orders</h2>
+                <span>Riwayat Pesanan</span>
+                <h2>Pesanan Anda</h2>
             </div>
         </section>
 
@@ -45,21 +45,21 @@ $orders = array_reverse($orders);
             <div class="filter-control">
                 <label>Status</label>
                 <select>
-                    <option>All Orders</option>
-                    <option>Delivered</option>
-                    <option>Shipped</option>
-                    <option>Processing</option>
+                    <option>Semua Pesanan</option>
+                    <option>Terkirim</option>
+                    <option>Dikirim</option>
+                    <option>Diproses</option>
                 </select>
             </div>
             <div class="filter-control">
-                <label>Time Range</label>
+                <label>Rentang Waktu</label>
                 <select>
-                    <option>Last 3 Months</option>
-                    <option>Last 6 Months</option>
-                    <option>Last Year</option>
+                    <option>3 Bulan Terakhir</option>
+                    <option>6 Bulan Terakhir</option>
+                    <option>1 Tahun Terakhir</option>
                 </select>
             </div>
-            <button class="btn btn-outline">Clear Filters</button>
+            <button class="btn btn-outline">Bersihkan Filter</button>
         </section>
 
         <section class="history-list">
@@ -80,18 +80,18 @@ $orders = array_reverse($orders);
                             </div>
                             <div class="history-card-info">
                                 <span class="status status-<?= strtolower(str_replace(' ', '-', $order['status'])) ?>"><?= htmlspecialchars($order['status']) ?></span>
-                                <strong>ORDER #<?= htmlspecialchars($order['order']) ?></strong>
+                                <strong>PESANAN #<?= htmlspecialchars($order['order']) ?></strong>
                                 <?php if ($item): ?>
                                     <p><?= htmlspecialchars($item['product']['name']) ?></p>
-                                    <p>Size: <?= htmlspecialchars($item['product']['size'] ?? '10.5') ?> • Quantity: <?= intval($item['quantity']) ?></p>
+                                    <p>Ukuran: <?= htmlspecialchars($item['product']['size'] ?? '10.5') ?> • Jumlah: <?= intval($item['quantity']) ?></p>
                                 <?php endif; ?>
                                 <div class="history-meta-row">
                                     <div>
-                                        <span>Ordered On</span>
+                                        <span>Dipesan Pada</span>
                                         <strong><?= htmlspecialchars($order['date']) ?></strong>
                                     </div>
                                     <div>
-                                        <span>Estimated Delivery</span>
+                                        <span>Perkiraan Pengiriman</span>
                                         <strong><?= htmlspecialchars($order['date']) ?></strong>
                                     </div>
                                 </div>
@@ -100,14 +100,14 @@ $orders = array_reverse($orders);
                         <div class="history-card-actions">
                             <strong><?= rupiah($order['total']) ?></strong>
                             <div class="history-buttons">
-                                <a class="btn btn-outline btn-small" href="#">View Details</a>
-                                <a class="btn btn-primary btn-small" href="#">Track Order</a>
+                                <a class="btn btn-outline btn-small" href="#">Lihat Detail</a>
+                                <a class="btn btn-primary btn-small" href="#">Lacak Pesanan</a>
                             </div>
                         </div>
                     </article>
                 <?php endforeach; ?>
                 <div class="history-more">
-                    <button class="btn btn-outline">Show More Orders</button>
+                    <button class="btn btn-outline">Tampilkan Pesanan Lain</button>
                 </div>
             <?php endif; ?>
         </section>

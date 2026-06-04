@@ -40,7 +40,7 @@ $recentOrders = array_slice($orders, 0, 2);
                     </div>
                 </div>
                 <div class="profile-actions">
-                    <a class="btn btn-primary" href="#">Edit Profile</a>
+                    <a class="btn btn-primary" href="#">Edit Profil</a>
                     <a class="btn btn-outline" href="actions.php?action=logout&redirect=profile.php">Logout</a>
                 </div>
             </div>
@@ -63,51 +63,51 @@ $recentOrders = array_slice($orders, 0, 2);
 
         <section class="profile-dashboard">
             <aside class="profile-sidebar">
-                <div class="sidebar-title">Account Menu</div>
+                <div class="sidebar-title">Menu Akun</div>
                 <ul class="sidebar-menu">
-                    <li class="active"><span>👤</span>My Profile</li>
-                    <li><a href="order-history.php"><span>🧾</span>Order History</a></li>
-                    <li><span>📍</span>My Address</li>
-                    <li><span>💳</span>Payment Methods</li>
-                    <li><span>🔔</span>Notification Settings</li>
-                    <li><span>❓</span>Help Center</li>
+                    <li class="active"><span>👤</span>Profil Saya</li>
+                    <li><a href="order-history.php"><span>🧾</span>Riwayat Pesanan</a></li>
+                    <li><span>📍</span>Alamat Saya</li>
+                    <li><span>💳</span>Metode Pembayaran</li>
+                    <li><span>🔔</span>Pengaturan Notifikasi</li>
+                    <li><span>❓</span>Pusat Bantuan</li>
                 </ul>
             </aside>
 
             <div class="dashboard-main">
                 <div class="section-header small order-header">
                     <div>
-                        <span>Account Details</span>
-                        <h2>Profile Information</h2>
+                        <span>Detail Akun</span>
+                        <h2>Informasi Profil</h2>
                     </div>
-                    <a class="view-all" href="profile.php">VIEW ALL</a>
+                    <a class="view-all" href="profile.php">LIHAT SEMUA</a>
                 </div>
 
                 <div class="detail-grid">
                     <div class="detail-card">
-                        <span>Full Name</span>
+                        <span>Nama Lengkap</span>
                         <strong><?= htmlspecialchars($currentUser['name']) ?></strong>
                     </div>
                     <div class="detail-card">
-                        <span>Email Address</span>
+                        <span>Email</span>
                         <strong><?= htmlspecialchars($currentUser['email']) ?></strong>
                     </div>
                     <div class="detail-card">
-                        <span>Phone Number</span>
+                        <span>Nomor HP</span>
                         <strong><?= htmlspecialchars($currentUser['phone']) ?></strong>
                     </div>
                     <div class="detail-card">
-                        <span>City</span>
+                        <span>Kota</span>
                         <strong><?= htmlspecialchars($currentUser['city']) ?></strong>
                     </div>
                 </div>
 
                 <div class="section-header small order-header">
                     <div>
-                        <span>Recent Orders</span>
-                        <h2>Recent Purchases</h2>
+                        <span>Pesanan Terbaru</span>
+                        <h2>Pembelian Terakhir</h2>
                     </div>
-                    <a class="view-all" href="profile.php">VIEW ALL</a>
+                    <a class="view-all" href="profile.php">LIHAT SEMUA</a>
                 </div>
 
                 <div class="orders-grid">
@@ -126,12 +126,12 @@ $recentOrders = array_slice($orders, 0, 2);
                                 </div>
                                 <div class="order-card-body">
                                     <span class="status status-<?= strtolower(str_replace(' ', '-', $order['status'])) ?>"><?= htmlspecialchars($order['status']) ?></span>
-                                    <strong><?= htmlspecialchars($item['product']['name'] ?? 'Order #'.htmlspecialchars($order['order'])) ?></strong>
-                                    <p>Order #<?= htmlspecialchars($order['order']) ?> • <?= htmlspecialchars($order['date']) ?></p>
+                                    <strong><?= htmlspecialchars($item['product']['name'] ?? 'Pesanan #'.htmlspecialchars($order['order'])) ?></strong>
+                                    <p>Pesanan #<?= htmlspecialchars($order['order']) ?> • <?= htmlspecialchars($order['date']) ?></p>
                                 </div>
                                 <div class="order-card-meta">
                                     <strong><?= rupiah($order['total']) ?></strong>
-                                    <a class="btn btn-outline btn-small" href="#">Track Order</a>
+                                    <a class="btn btn-outline btn-small" href="#">Lacak Pesanan</a>
                                 </div>
                             </article>
                         <?php endforeach; ?>
